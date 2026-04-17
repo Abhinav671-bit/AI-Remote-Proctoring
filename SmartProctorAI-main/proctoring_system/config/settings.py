@@ -1,0 +1,4 @@
+TARGET_CLASSES = ['person', 'cell phone', 'headphone', 'book']
+CONFIDENCE_THRESHOLD = 0.5
+CAMERA_ID = 0
+MAX_TRACKING_DISAPPEARED = 30
